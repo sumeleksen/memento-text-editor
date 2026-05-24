@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Memento Text Editor</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>Memento Text Editor</h1>
+
+    <p>
+        Реализация паттерна проектирования Memento
+    </p>
+
+</header>
+
+<div class="container">
+
+    <div class="editor-panel">
+
+        <h2>Текстовый редактор</h2>
+
+        <textarea
+            id="editor"
+            placeholder="Введите текст..."
+        ></textarea>
+
+        <div class="buttons">
+
+            <button
+                class="save-btn"
+                onclick="saveState()"
+            >
+                Сохранить
+            </button>
+
+            <button
+                class="restore-btn"
+                onclick="restoreLast()"
+            >
+                Undo
+            </button>
+
+            <button
+                class="clear-btn"
+                onclick="clearEditor()"
+            >
+                Очистить
+            </button>
+
+        </div>
+
+        <div class="stats">
+
+            <p id="charCount">
+                Символов: 0
+            </p>
+
+            <p id="saveCount">
+                Сохранений: 0
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="history-panel">
+
+        <h2>История состояний</h2>
+
+        <div id="history"></div>
+
+    </div>
+
+</div>
+
+<footer>
+
+    Курсовая работа — Паттерн Memento
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
